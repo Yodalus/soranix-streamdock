@@ -1,0 +1,6 @@
+*.bak
+*.preclean
+*debug*.txt
+.DS_Store
+Thumbs.db
+*.log
