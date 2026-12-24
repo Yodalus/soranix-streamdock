@@ -1,0 +1,6 @@
+﻿{
+  "name": "soranix-ajazz-plugin",
+  "version": "1.0.0",
+  "main": "plugin/index.js",
+  "dependencies": { "ws": "^8.18.0" }
+}

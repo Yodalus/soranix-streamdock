@@ -1,0 +1,306 @@
+{
+    "Actions":  [
+                    {
+                        "Name":  "Плей / Пауза",
+                        "States":  [
+                                       {
+                                           "Image":  "icons/act_playpause"
+                                       }
+                                   ],
+                        "SupportedInMultiActions":  true,
+                        "Tooltip":  "Play / Pause",
+                        "UUID":  "com.soranix.streamdock.playpause",
+                        "Icon":  "icons/act_playpause",
+                        "Controllers":  [
+                                            "Keypad",
+                                            "Information"
+                                        ]
+                    },
+                    {
+                        "Name":  "Следующий трек",
+                        "States":  [
+                                       {
+                                           "Image":  "icons/act_next"
+                                       }
+                                   ],
+                        "SupportedInMultiActions":  true,
+                        "Tooltip":  "Next",
+                        "UUID":  "com.soranix.streamdock.next",
+                        "Icon":  "icons/act_next",
+                        "Controllers":  [
+                                            "Keypad",
+                                            "Information"
+                                        ]
+                    },
+                    {
+                        "Name":  "Предыдущий трек",
+                        "States":  [
+                                       {
+                                           "Image":  "icons/act_prev"
+                                       }
+                                   ],
+                        "SupportedInMultiActions":  true,
+                        "Tooltip":  "Prev",
+                        "UUID":  "com.soranix.streamdock.prev",
+                        "Icon":  "icons/act_prev",
+                        "Controllers":  [
+                                            "Keypad",
+                                            "Information"
+                                        ]
+                    },
+                    {
+                        "Name":  "Лайк",
+                        "States":  [
+                                       {
+                                           "Image":  "icons/act_like"
+                                       }
+                                   ],
+                        "SupportedInMultiActions":  true,
+                        "Tooltip":  "Like",
+                        "UUID":  "com.soranix.streamdock.like",
+                        "Icon":  "icons/act_like",
+                        "Controllers":  [
+                                            "Keypad",
+                                            "Information"
+                                        ]
+                    },
+                    {
+                        "Name":  "Случайный порядок",
+                        "States":  [
+                                       {
+                                           "Image":  "icons/act_shuffle"
+                                       }
+                                   ],
+                        "SupportedInMultiActions":  true,
+                        "Tooltip":  "Shuffle",
+                        "UUID":  "com.soranix.streamdock.shuffle",
+                        "Icon":  "icons/act_shuffle",
+                        "Controllers":  [
+                                            "Keypad",
+                                            "Information"
+                                        ]
+                    },
+                    {
+                        "Name":  "Повтор",
+                        "States":  [
+                                       {
+                                           "Image":  "icons/act_repeat"
+                                       }
+                                   ],
+                        "SupportedInMultiActions":  true,
+                        "Tooltip":  "Repeat",
+                        "UUID":  "com.soranix.streamdock.repeat",
+                        "Icon":  "icons/act_repeat",
+                        "Controllers":  [
+                                            "Keypad",
+                                            "Information"
+                                        ]
+                    },
+                    {
+                        "Name":  "Громкость +",
+                        "States":  [
+                                       {
+                                           "Image":  "icons/act_volup"
+                                       }
+                                   ],
+                        "SupportedInMultiActions":  true,
+                        "Tooltip":  "Vol +",
+                        "UUID":  "com.soranix.streamdock.volup",
+                        "Icon":  "icons/act_volup",
+                        "Controllers":  [
+                                            "Keypad",
+                                            "Information"
+                                        ]
+                    },
+                    {
+                        "Name":  "Громкость −",
+                        "States":  [
+                                       {
+                                           "Image":  "icons/act_voldown"
+                                       }
+                                   ],
+                        "SupportedInMultiActions":  true,
+                        "Tooltip":  "Vol -",
+                        "UUID":  "com.soranix.streamdock.voldown",
+                        "Icon":  "icons/act_voldown",
+                        "Controllers":  [
+                                            "Keypad",
+                                            "Information"
+                                        ]
+                    },
+                    {
+                        "Name":  "Выключить звук",
+                        "States":  [
+                                       {
+                                           "Image":  "icons/act_mute"
+                                       }
+                                   ],
+                        "SupportedInMultiActions":  true,
+                        "Tooltip":  "Mute",
+                        "UUID":  "com.soranix.streamdock.mute",
+                        "Icon":  "icons/act_mute",
+                        "Controllers":  [
+                                            "Keypad",
+                                            "Information"
+                                        ]
+                    },
+                    {
+                        "Name":  "Обложка трека",
+                        "States":  [
+                                       {
+                                           "TitleAlignment":  "center",
+                                           "FontSize":  "12",
+                                           "Image":  "icons/act_cover"
+                                       }
+                                   ],
+                        "SupportedInMultiActions":  false,
+                        "Tooltip":  "Cover",
+                        "UUID":  "com.soranix.streamdock.cover",
+                        "DisableAutomaticStates":  true,
+                        "Icon":  "icons/act_cover",
+                        "Controllers":  [
+                                            "Keypad",
+                                            "Information"
+                                        ]
+                    },
+                    {
+                        "Name":  "Название трека",
+                        "States":  [
+                                       {
+                                           "Image":  "icons/act_title"
+                                       }
+                                   ],
+                        "SupportedInMultiActions":  false,
+                        "Tooltip":  "Title",
+                        "UUID":  "com.soranix.streamdock.title",
+                        "Icon":  "icons/act_title",
+                        "Controllers":  [
+                                            "Keypad",
+                                            "Information"
+                                        ]
+                    },
+                    {
+                        "Name":  "Время трека",
+                        "States":  [
+                                       {
+                                           "Image":  "icons/act_time"
+                                       }
+                                   ],
+                        "SupportedInMultiActions":  false,
+                        "Tooltip":  "Time",
+                        "UUID":  "com.soranix.streamdock.time",
+                        "Icon":  "icons/act_time",
+                        "Controllers":  [
+                                            "Keypad",
+                                            "Information"
+                                        ]
+                    },
+                    {
+                        "Name":  "Запуск Soranix",
+                        "States":  [
+                                       {
+                                           "Image":  "icons/category"
+                                       }
+                                   ],
+                        "SupportedInMultiActions":  true,
+                        "Tooltip":  "Launch Soranix",
+                        "UUID":  "com.soranix.streamdock.launch",
+                        "Icon":  "icons/category",
+                        "Controllers":  [
+                                            "Keypad",
+                                            "Information"
+                                        ]
+                    },
+                    {
+                        "UUID":  "com.soranix.streamdock.provider",
+                        "Name":  "Провайдер (сервис)",
+                        "Tooltip":  "Показывает активный сервис (Spotify / Яндекс и др.) и переключает его по кругу",
+                        "States":  [
+                                       {
+                                           "TitleAlignment":  "middle",
+                                           "FontSize":  "12",
+                                           "Image":  "icons/act_provider"
+                                       }
+                                   ],
+                        "Icon":  "icons/act_provider",
+                        "Controllers":  [
+                                            "Keypad",
+                                            "Information"
+                                        ]
+                    },
+                    {
+                        "UUID":  "com.soranix.streamdock.seekback",
+                        "Name":  "Назад 15 сек",
+                        "Icon":  "icons/act_seekback",
+                        "Tooltip":  "Перемотать трек на 15 секунд назад",
+                        "Controllers":  [
+                                            "Keypad",
+                                            "Information"
+                                        ],
+                        "States":  [
+                                       {
+                                           "Image":  "icons/act_seekback",
+                                           "TitleAlignment":  "middle",
+                                           "FontSize":  "12"
+                                       }
+                                   ]
+                    },
+                    {
+                        "UUID":  "com.soranix.streamdock.seekfwd",
+                        "Name":  "Вперёд 15 сек",
+                        "Icon":  "icons/act_seekfwd",
+                        "Tooltip":  "Перемотать трек на 15 секунд вперёд",
+                        "Controllers":  [
+                                            "Keypad",
+                                            "Information"
+                                        ],
+                        "States":  [
+                                       {
+                                           "Image":  "icons/act_seekfwd",
+                                           "TitleAlignment":  "middle",
+                                           "FontSize":  "12"
+                                       }
+                                   ]
+                    },
+                    {
+                        "UUID":  "com.soranix.streamdock.playliked",
+                        "Name":  "Любимые треки",
+                        "Icon":  "icons/act_playliked",
+                        "Tooltip":  "Запустить плейлист Любимые треки (сохраняя текущий shuffle)",
+                        "Controllers":  [
+                                            "Keypad",
+                                            "Information"
+                                        ],
+                        "States":  [
+                                       {
+                                           "TitleAlignment":  "middle",
+                                           "FontSize":  "12",
+                                           "Image":  "icons/act_playliked"
+                                       }
+                                   ]
+                    }
+                ],
+    "Author":  "Yodalus",
+    "Category":  "Soranix",
+    "Description":  "Control Soranix player from Stream Dock",
+    "Name":  "Soranix",
+    "SDKVersion":  2,
+    "Software":  {
+                     "MinimumVersion":  "2.9"
+                 },
+    "OS":  [
+               {
+                   "Platform":  "windows",
+                   "MinimumVersion":  "10"
+               }
+           ],
+    "UUID":  "com.soranix.streamdock",
+    "CategoryIcon":  "icons/soranix_logo",
+    "Icon":  "icons/soranix_logo",
+    "URL":  "https://github.com/Yodalus/soranix-streamdock",
+    "CodePathWin":  "plugin/index.js",
+    "Nodejs":  {
+                   "Version":  "20"
+               },
+    "Version":  "1.0.1"
+}
