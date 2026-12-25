@@ -1,0 +1,22 @@
+[1225/191441.618:ERROR:tcp_socket_win.cc(346)] bind() returned an error: Обычно разрешается только одно использование адреса сокета (протокол/сетевой адрес/порт). (0x2740)
+[1225/191441.618:ERROR:devtools_http_handler.cc(309)] Cannot start http server for devtools.
+[1225/191641.890:ERROR:gpu_init.cc(523)] Passthrough is not supported, GL is disabled, ANGLE is 
+[1225/192923.138:ERROR:tcp_socket_win.cc(346)] bind() returned an error: Обычно разрешается только одно использование адреса сокета (протокол/сетевой адрес/порт). (0x2740)
+[1225/192923.138:ERROR:devtools_http_handler.cc(309)] Cannot start http server for devtools.
+[1225/193123.440:ERROR:gpu_init.cc(523)] Passthrough is not supported, GL is disabled, ANGLE is 
+[1225/193128.978:ERROR:tcp_socket_win.cc(346)] bind() returned an error: Обычно разрешается только одно использование адреса сокета (протокол/сетевой адрес/порт). (0x2740)
+[1225/193128.979:ERROR:devtools_http_handler.cc(309)] Cannot start http server for devtools.
+[1225/193329.262:ERROR:gpu_init.cc(523)] Passthrough is not supported, GL is disabled, ANGLE is 
+[1225/193541.288:ERROR:tcp_socket_win.cc(346)] bind() returned an error: Обычно разрешается только одно использование адреса сокета (протокол/сетевой адрес/порт). (0x2740)
+[1225/193541.288:ERROR:devtools_http_handler.cc(309)] Cannot start http server for devtools.
+[1225/193733.551:ERROR:tcp_socket_win.cc(346)] bind() returned an error: Обычно разрешается только одно использование адреса сокета (протокол/сетевой адрес/порт). (0x2740)
+[1225/193733.553:ERROR:devtools_http_handler.cc(309)] Cannot start http server for devtools.
+[1225/193933.858:ERROR:gpu_init.cc(523)] Passthrough is not supported, GL is disabled, ANGLE is 
+[1225/194144.329:ERROR:tcp_socket_win.cc(346)] bind() returned an error: Обычно разрешается только одно использование адреса сокета (протокол/сетевой адрес/порт). (0x2740)
+[1225/194144.329:ERROR:devtools_http_handler.cc(309)] Cannot start http server for devtools.
+[1225/194344.653:ERROR:gpu_init.cc(523)] Passthrough is not supported, GL is disabled, ANGLE is 
+[1225/194502.924:ERROR:tcp_socket_win.cc(346)] bind() returned an error: Обычно разрешается только одно использование адреса сокета (протокол/сетевой адрес/порт). (0x2740)
+[1225/194502.924:ERROR:devtools_http_handler.cc(309)] Cannot start http server for devtools.
+[1225/194656.235:ERROR:tcp_socket_win.cc(346)] bind() returned an error: Обычно разрешается только одно использование адреса сокета (протокол/сетевой адрес/порт). (0x2740)
+[1225/194656.236:ERROR:devtools_http_handler.cc(309)] Cannot start http server for devtools.
+[1225/194856.527:ERROR:gpu_init.cc(523)] Passthrough is not supported, GL is disabled, ANGLE is 
