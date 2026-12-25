@@ -163,7 +163,39 @@ const params = {};
 for (let i = 0; i < args.length; i += 2) params[args[i].replace(/^-+/, '')] = args[i + 1];
 
 const sdPort = params.port, pluginUUID = params.pluginUUID, registerEvent = params.registerEvent;
-const EXE_PATH = "C:\\Users\\banan\\AppData\\Local\\Programs\\Soranix\\Soranix.exe";
+
+const SORANIX_PATH_FILE = path.join(__dirname, '..', 'soranix-path.json');
+function loadUserPath() {
+  try {
+    const data = JSON.parse(fs.readFileSync(SORANIX_PATH_FILE, 'utf8'));
+    if (data && data.path) {
+      if (fs.existsSync(data.path)) return data.path;
+      try { fs.unlinkSync(SORANIX_PATH_FILE); } catch (_) {}
+    }
+  } catch (_) {}
+  return null;
+}
+function saveUserPath(p) {
+  try { fs.writeFileSync(SORANIX_PATH_FILE, JSON.stringify({ path: p }, null, 2), 'utf8'); } catch (_) {}
+}
+function pickSoranixExe() {
+  return new Promise((resolve) => {
+    const ps = "Add-Type -AssemblyName System.Windows.Forms; $d = New-Object System.Windows.Forms.OpenFileDialog; $d.Filter = 'Soranix.exe|Soranix.exe|Все файлы|*.*'; $d.Title = 'Укажите Soranix.exe'; if ($d.ShowDialog() -eq 'OK') { Write-Output $d.FileName }";
+    const { spawn } = require('child_process');
+    const child = spawn('powershell.exe', ['-NoProfile', '-STA', '-Command', ps], { stdio: ['ignore', 'pipe', 'ignore'] });
+    let out = '';
+    child.stdout.on('data', d => out += d.toString());
+    child.on('close', () => resolve(out.trim() || null));
+  });
+}
+
+let soranixPathFromSettings = '';
+
+function findSoranixExe() {
+  if (soranixPathFromSettings && fs.existsSync(soranixPathFromSettings)) return soranixPathFromSettings;
+  return loadUserPath();
+}
+
 
 let sdWs = null, cdpWs = null, cdpMsgId = 1, marqueeOffset = 0, polling = false, launching = false;
 const cdpPending = new Map();
@@ -200,6 +232,17 @@ function connectStreamDock() {
         contexts.delete(msg.context);
       } else if (msg.event === 'keyDown') {
         handleKeyDown(msg.action);
+      } else if (msg.event === 'didReceiveSettings') {
+        const s = (msg.payload && msg.payload.settings) || {};
+        if (s.soranixPath) soranixPathFromSettings = s.soranixPath;
+      } else if (msg.event === 'sendToPlugin' && msg.payload && msg.payload.pickSoranix) {
+        pickSoranixExe().then((p) => {
+          if (p && sdWs && sdWs.readyState === WebSocket.OPEN) {
+            sdWs.send(JSON.stringify({ event: 'sendToPropertyInspector', context: msg.context, payload: { soranixPath: p } }));
+            soranixPathFromSettings = p;
+            saveUserPath(p);
+          }
+        });
       }
     } catch {}
   });
@@ -272,11 +315,17 @@ async function handleKeyDown(action) {
       return;
     }
     if (launching) return;
-    if (EXE_PATH && fs.existsSync(EXE_PATH)) {
+    (async () => {
+      let exe = findSoranixExe();
+      if (!exe) {
+        exe = await pickSoranixExe();
+        if (!exe) return;
+        saveUserPath(exe);
+      }
       launching = true;
       setTimeout(() => { launching = false; }, 5000);
-      spawn(EXE_PATH, ['--remote-debugging-port=9222', '--remote-allow-origins=*'], { detached: true, stdio: 'ignore' }).unref();
-    }
+      spawn(exe, ['--remote-debugging-port=9222', '--remote-allow-origins=*'], { detached: true, stdio: 'ignore' }).unref();
+    })();
     return;
   }
   if (!state.connected) return;
