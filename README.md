@@ -1,4 +1,4 @@
-# Soranix Stream Dock
+# Soranix (Electron) Stream Dock
 
 Manage playback on 5x3 Keypad and Information slots (built-in Node 20).
 
