@@ -1,7 +1,7 @@
-{
+﻿{
     "Actions":  [
                     {
-                        "Name":  "Плей / Пауза",
+                        "Name":  "РџР»РµР№ / РџР°СѓР·Р°",
                         "States":  [
                                        {
                                            "Image":  "icons/act_playpause"
@@ -17,7 +17,7 @@
                                         ]
                     },
                     {
-                        "Name":  "Следующий трек",
+                        "Name":  "РЎР»РµРґСѓСЋС‰РёР№ С‚СЂРµРє",
                         "States":  [
                                        {
                                            "Image":  "icons/act_next"
@@ -33,7 +33,7 @@
                                         ]
                     },
                     {
-                        "Name":  "Предыдущий трек",
+                        "Name":  "РџСЂРµРґС‹РґСѓС‰РёР№ С‚СЂРµРє",
                         "States":  [
                                        {
                                            "Image":  "icons/act_prev"
@@ -49,7 +49,7 @@
                                         ]
                     },
                     {
-                        "Name":  "Лайк",
+                        "Name":  "Р›Р°Р№Рє",
                         "States":  [
                                        {
                                            "Image":  "icons/act_like"
@@ -65,7 +65,7 @@
                                         ]
                     },
                     {
-                        "Name":  "Случайный порядок",
+                        "Name":  "РЎР»СѓС‡Р°Р№РЅС‹Р№ РїРѕСЂСЏРґРѕРє",
                         "States":  [
                                        {
                                            "Image":  "icons/act_shuffle"
@@ -81,7 +81,7 @@
                                         ]
                     },
                     {
-                        "Name":  "Повтор",
+                        "Name":  "РџРѕРІС‚РѕСЂ",
                         "States":  [
                                        {
                                            "Image":  "icons/act_repeat"
@@ -97,7 +97,7 @@
                                         ]
                     },
                     {
-                        "Name":  "Громкость +",
+                        "Name":  "Р“СЂРѕРјРєРѕСЃС‚СЊ +",
                         "States":  [
                                        {
                                            "Image":  "icons/act_volup"
@@ -113,7 +113,7 @@
                                         ]
                     },
                     {
-                        "Name":  "Громкость −",
+                        "Name":  "Р“СЂРѕРјРєРѕСЃС‚СЊ в€’",
                         "States":  [
                                        {
                                            "Image":  "icons/act_voldown"
@@ -129,7 +129,7 @@
                                         ]
                     },
                     {
-                        "Name":  "Выключить звук",
+                        "Name":  "Р’С‹РєР»СЋС‡РёС‚СЊ Р·РІСѓРє",
                         "States":  [
                                        {
                                            "Image":  "icons/act_mute"
@@ -145,7 +145,7 @@
                                         ]
                     },
                     {
-                        "Name":  "Обложка трека",
+                        "Name":  "РћР±Р»РѕР¶РєР° С‚СЂРµРєР°",
                         "States":  [
                                        {
                                            "TitleAlignment":  "center",
@@ -164,7 +164,7 @@
                                         ]
                     },
                     {
-                        "Name":  "Название трека",
+                        "Name":  "РќР°Р·РІР°РЅРёРµ С‚СЂРµРєР°",
                         "States":  [
                                        {
                                            "Image":  "icons/act_title"
@@ -180,7 +180,7 @@
                                         ]
                     },
                     {
-                        "Name":  "Время трека",
+                        "Name":  "Р’СЂРµРјСЏ С‚СЂРµРєР°",
                         "States":  [
                                        {
                                            "Image":  "icons/act_time"
@@ -196,7 +196,7 @@
                                         ]
                     },
                     {
-                        "Name":  "Запуск Soranix",
+                        "Name":  "Р—Р°РїСѓСЃРє Soranix",
                         "States":  [
                                        {
                                            "Image":  "icons/category"
@@ -213,8 +213,8 @@
                     },
                     {
                         "UUID":  "com.soranix.streamdock.provider",
-                        "Name":  "Провайдер (сервис)",
-                        "Tooltip":  "Показывает активный сервис (Spotify / Яндекс и др.) и переключает его по кругу",
+                        "Name":  "РџСЂРѕРІР°Р№РґРµСЂ (СЃРµСЂРІРёСЃ)",
+                        "Tooltip":  "РџРѕРєР°Р·С‹РІР°РµС‚ Р°РєС‚РёРІРЅС‹Р№ СЃРµСЂРІРёСЃ (Spotify / РЇРЅРґРµРєСЃ Рё РґСЂ.) Рё РїРµСЂРµРєР»СЋС‡Р°РµС‚ РµРіРѕ РїРѕ РєСЂСѓРіСѓ",
                         "States":  [
                                        {
                                            "TitleAlignment":  "middle",
@@ -230,9 +230,9 @@
                     },
                     {
                         "UUID":  "com.soranix.streamdock.seekback",
-                        "Name":  "Назад 15 сек",
+                        "Name":  "РќР°Р·Р°Рґ 15 СЃРµРє",
                         "Icon":  "icons/act_seekback",
-                        "Tooltip":  "Перемотать трек на 15 секунд назад",
+                        "Tooltip":  "РџРµСЂРµРјРѕС‚Р°С‚СЊ С‚СЂРµРє РЅР° 15 СЃРµРєСѓРЅРґ РЅР°Р·Р°Рґ",
                         "Controllers":  [
                                             "Keypad",
                                             "Information"
@@ -247,9 +247,9 @@
                     },
                     {
                         "UUID":  "com.soranix.streamdock.seekfwd",
-                        "Name":  "Вперёд 15 сек",
+                        "Name":  "Р’РїРµСЂС‘Рґ 15 СЃРµРє",
                         "Icon":  "icons/act_seekfwd",
-                        "Tooltip":  "Перемотать трек на 15 секунд вперёд",
+                        "Tooltip":  "РџРµСЂРµРјРѕС‚Р°С‚СЊ С‚СЂРµРє РЅР° 15 СЃРµРєСѓРЅРґ РІРїРµСЂС‘Рґ",
                         "Controllers":  [
                                             "Keypad",
                                             "Information"
@@ -264,9 +264,9 @@
                     },
                     {
                         "UUID":  "com.soranix.streamdock.playliked",
-                        "Name":  "Любимые треки",
+                        "Name":  "Р›СЋР±РёРјС‹Рµ С‚СЂРµРєРё",
                         "Icon":  "icons/act_playliked",
-                        "Tooltip":  "Запустить плейлист Любимые треки (сохраняя текущий shuffle)",
+                        "Tooltip":  "Р—Р°РїСѓСЃС‚РёС‚СЊ РїР»РµР№Р»РёСЃС‚ Р›СЋР±РёРјС‹Рµ С‚СЂРµРєРё (СЃРѕС…СЂР°РЅСЏСЏ С‚РµРєСѓС‰РёР№ shuffle)",
                         "Controllers":  [
                                             "Keypad",
                                             "Information"
@@ -302,5 +302,6 @@
     "Nodejs":  {
                    "Version":  "20"
                },
-    "Version":  "1.0.1"
+    "Version":  "1.0.1",
+    "PropertyInspectorPath":  "propertyinspector.html"
 }
