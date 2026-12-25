@@ -1,0 +1,22 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; color: #d8d8d8; margin: 8px; }
+  label { display:block; margin: 6px 0 2px; }
+  .row { display:flex; gap:4px; align-items:center; }
+  input[type=text] { flex:1; background:#2a2a2a; color:#ddd; border:1px solid #444; border-radius:3px; padding:3px 5px; }
+  button { background:#3a3a3a; color:#ddd; border:1px solid #555; border-radius:3px; padding:3px 8px; cursor:pointer; }
+  button:hover { background:#454545; }
+</style>
+</head>
+<body>
+  <label for="exe">Путь к Soranix.exe</label>
+  <div class="row">
+    <input id="exe" type="text" placeholder="C:\...\Soranix.exe">
+    <button id="browse">Обзор…</button>
+  </div>
+  <script src="propertyinspector.js"></script>
+</body>
+</html>
